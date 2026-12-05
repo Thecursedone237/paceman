@@ -1,0 +1,15 @@
+:root{--bg:#05060f;--ink:#f2f3ff;--dim:#8b8fb8;--y:#ffe600;--b:#a77bff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Trebuchet MS",system-ui,sans-serif;overflow:hidden}
+#stage{position:fixed;inset:0}
+.hud{position:fixed;top:0;left:0;right:0;display:flex;gap:24px;padding:14px 20px;font-size:18px;pointer-events:none;text-shadow:0 0 8px #000}
+.hud b{color:var(--y);font-size:22px}
+.msg{position:fixed;top:64px;left:0;right:0;text-align:center;color:var(--y);font-size:22px;pointer-events:none}
+.hint{position:fixed;bottom:12px;left:0;right:0;text-align:center;color:var(--dim);font-size:13px}
+.panel{position:fixed;inset:0;display:grid;place-items:center;background:rgba(5,6,15,.86)}
+.card{width:min(92vw,420px);padding:28px;border:2px solid var(--b);border-radius:18px;background:#0b0d24;box-shadow:0 0 40px #a77bff}
+h1{margin:0 0 6px;font-size:40px;color:var(--y);letter-spacing:1px}
+p{color:var(--dim);line-height:1.5;margin:6px 0 16px}
+input{width:100%;padding:12px;border-radius:10px;border:2px solid var(--b);background:#05060f;color:var(--ink);font-size:16px;margin-bottom:12px}
+button{width:100%;padding:13px;border:0;border-radius:10px;background:var(--y);color:#111;font-size:17px;font-weight:700;cursor:pointer}
+ol{padding-left:22px;margin:14px 0}li{padding:3px 0}li span{float:right;color:var(--y)}
